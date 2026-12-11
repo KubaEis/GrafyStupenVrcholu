@@ -13,6 +13,7 @@ public class Vrchol {
         this.nazev = nazev;
     }
 
+
     @Override
     public String toString() {
         return nazev;

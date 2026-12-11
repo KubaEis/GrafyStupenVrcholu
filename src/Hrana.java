@@ -23,6 +23,7 @@ public class Hrana {
         this.v = v;
     }
 
+
     @Override
     public String toString() {
         return u.toString() + "-" + v.toString();
